@@ -1,0 +1,113 @@
+{
+  "draws": [
+    {
+      "label": "Pilot",
+      "lo": 0,
+      "hi": 1999999,
+      "raw": 4340,
+      "parent": 4340,
+      "eligible": 2412,
+      "strict_eligible": 2412,
+      "stage1": 1,
+      "strict_hits": 1,
+      "stage2": null,
+      "localized": 0,
+      "retained": 0
+    },
+    {
+      "label": "Sample 1",
+      "lo": 2000000,
+      "hi": 53512994,
+      "raw": 250000,
+      "parent": 112036,
+      "eligible": 95861,
+      "strict_eligible": 63426,
+      "stage1": 135,
+      "strict_hits": 90,
+      "stage2": 44,
+      "localized": 6,
+      "retained": 5
+    },
+    {
+      "label": "Sample 2",
+      "lo": 1760201809,
+      "hi": 1811709498,
+      "raw": 250000,
+      "parent": 112283,
+      "eligible": 63864,
+      "strict_eligible": 63864,
+      "stage1": 113,
+      "strict_hits": 113,
+      "stage2": 45,
+      "localized": 5,
+      "retained": 5
+    },
+    {
+      "label": "Sample 3",
+      "lo": 53513012,
+      "hi": 104999683,
+      "raw": 250000,
+      "parent": 111871,
+      "eligible": 96027,
+      "strict_eligible": 63753,
+      "stage1": 130,
+      "strict_hits": 91,
+      "stage2": 41,
+      "localized": 6,
+      "retained": 4
+    }
+  ],
+  "excluded": [
+    "3496509309189181184",
+    "4843191593270342656",
+    "4649396037451459712",
+    "2660349163149053824",
+    "3190232820489766656",
+    "2956570141274256512",
+    "2644370304260053376"
+  ],
+  "third_pages": [
+    [
+      53513012,
+      58681562
+    ],
+    [
+      58681946,
+      63813458
+    ],
+    [
+      63813752,
+      68998323
+    ],
+    [
+      68998863,
+      74116274
+    ],
+    [
+      74116286,
+      79269584
+    ],
+    [
+      79269592,
+      84434317
+    ],
+    [
+      84434534,
+      89574810
+    ],
+    [
+      89575008,
+      94723186
+    ],
+    [
+      94723421,
+      99861338
+    ],
+    [
+      99861394,
+      104999683
+    ]
+  ],
+  "second_ordered_ids_sha256": "d722d6e116836c79705c571b2297bcf031561392895abcb58abb5cc21c7e3a8a",
+  "third_vs_first_overlap": 0
+}

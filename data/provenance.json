@@ -1,0 +1,20 @@
+{
+  "results_sha256": [
+    "e3690642a2c0250414fb5ae39381ec8fab459b2b5b69d1211f63a71fb5336cba",
+    "c8a1e34fca54bb23ee7d5bbae3c5ce3fde81537dd5a00fadd231fff4c5c3cbec",
+    "90beb547277d6bba55f15faeb2f43370029137da324d211b8f0754fe605a116f"
+  ],
+  "source_manifest_sha256": [
+    "d5b27bcabfd4206701c5ea0ce6d7416756cdedf3dee58f69a1ed564053e9dd78",
+    "46179b8dd8c44e6b6f7911cae032bdb6f73cbf7afa19bd370e62f3d4c0c5dec7",
+    "b5ef4215c04e3498df55f882a5b583542f9e69dd2b3e0822418cd3f765ec34a4",
+    "d67603747302d3118e39868309bdff393a938594288c38fe7cc2130c1e06ef31"
+  ],
+  "third_triage_sha256": "1a78e3e6e4904f3dad28cc2a695c70267077f8febd93f2038be7ea242c94cae7",
+  "second_survivors_sha256": "67a6d026cf3f9972744fecc5ce0175017cfbce3c66e88f52fdce36824f83e61b",
+  "inputs": [
+    "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/11/1119/1119m016_ac51/1119m016_ac51-w3-int-3.fits",
+    "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/11/1119/1119m016_ac51/1119m016_ac51-w4-int-3.fits",
+    "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi"
+  ]
+}

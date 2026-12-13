@@ -1,0 +1,47 @@
+{
+  "checked_utc": "2026-12-13T21:44:13.959584+00:00",
+  "gaia_dr3": "3061588035898344064",
+  "allwise": "J072650.13-020830.4",
+  "ra": 111.70891422207171,
+  "dec": -2.1418158500098428,
+  "checks": {
+    "skydex_llms": {
+      "status": 200,
+      "gaia_match": false,
+      "allwise_match": false
+    },
+    "arxiv": {
+      "status": 200,
+      "entries": 0
+    },
+    "openalex": {
+      "gaia": 0,
+      "allwise": 0
+    },
+    "zenodo": {
+      "gaia": 0,
+      "allwise": 0
+    },
+    "simbad_cfa_10arcsec": {
+      "status": 200,
+      "rows": []
+    },
+    "vsx_cfa_15arcsec": {
+      "status": 200,
+      "rows": []
+    },
+    "exofop_tess": {
+      "status": 200,
+      "tic_id": "64572921",
+      "tois": 0,
+      "ctois": 0,
+      "stellarcomp": 0,
+      "imaging": 0
+    },
+    "ned_15arcsec": {
+      "status": "ERROR",
+      "error": "HTTP Error 503: Service Unavailable",
+      "no_obj": null
+    }
+  }
+}
